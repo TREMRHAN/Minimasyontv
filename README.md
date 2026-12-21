@@ -7,4 +7,4 @@ Her filmin klasöründe videolar, kapaklar (`kapaklar/`) ve platform başına ba
 |---|---|---|---|
 | [GİZLİ CEO: Kurye Kapısı](Gizli-CEO-Kurye-Kapisi/) | 15 | 24:51 (2 parça) | 22 Ara 2026 – 6 Oca 2027, her gün 18:00 |
 
-Yayın takvimi: `TAKVIM.json` · Otomasyon talimatları: `CLAUDE.md` · Son durum: `DURUM.md`
+Elle yükleme: `YUKLEME_REHBERI.md` · Yayın takvimi: `TAKVIM.json` · Otomasyon talimatları: `CLAUDE.md` · Son durum: `DURUM.md`

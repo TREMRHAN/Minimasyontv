@@ -1,5 +1,9 @@
 # Minimasyon TV: Otomatik Yayın ve Üretim Talimatları
 
+> **2026-12-21 KARARI:** Kullanıcı videoları **kendisi elle yükleyecek**. Buffer'a gönderi oluşturma
+> (§1, §3, §4'ün 2-4. adımları devre dışı). Günlük görev yalnızca §5'i (yeni film üretimi) yürütür ve
+> takvimi/yayın paketini hazırlar.
+
 Bu depo **Minimasyon TV** kanalının yayın deposudur. Her film (dizi) kendi klasöründe durur.
 Kullanıcı (yapımcı) **soru sorulmasını istemiyor**: her şey otomatik yürür. Bu dosyayı okuyan
 zamanlanmış oturum aşağıdaki "Günlük görev"i baştan sona uygular ve sonucu commit + push eder.
