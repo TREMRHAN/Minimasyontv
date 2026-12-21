@@ -1,0 +1,364 @@
+{
+ "saat_dilimi": "Europe/Istanbul",
+ "utc_ofset": "+03:00",
+ "yayin": [
+  {
+   "tarih": "2026-12-22",
+   "saat": "18:00",
+   "film": "Gizli-CEO-Kurye-Kapisi",
+   "tur": "short",
+   "bolum": 1,
+   "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_01.json",
+   "platformlar": {
+    "youtube": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    },
+    "instagram": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    },
+    "tiktok": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    }
+   }
+  },
+  {
+   "tarih": "2026-12-23",
+   "saat": "18:00",
+   "film": "Gizli-CEO-Kurye-Kapisi",
+   "tur": "short",
+   "bolum": 2,
+   "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_02.json",
+   "platformlar": {
+    "youtube": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    },
+    "instagram": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    },
+    "tiktok": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    }
+   }
+  },
+  {
+   "tarih": "2026-12-24",
+   "saat": "18:00",
+   "film": "Gizli-CEO-Kurye-Kapisi",
+   "tur": "short",
+   "bolum": 3,
+   "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_03.json",
+   "platformlar": {
+    "youtube": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    },
+    "instagram": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    },
+    "tiktok": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    }
+   }
+  },
+  {
+   "tarih": "2026-12-25",
+   "saat": "18:00",
+   "film": "Gizli-CEO-Kurye-Kapisi",
+   "tur": "short",
+   "bolum": 4,
+   "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_04.json",
+   "platformlar": {
+    "youtube": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    },
+    "instagram": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    },
+    "tiktok": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    }
+   }
+  },
+  {
+   "tarih": "2026-12-26",
+   "saat": "18:00",
+   "film": "Gizli-CEO-Kurye-Kapisi",
+   "tur": "short",
+   "bolum": 5,
+   "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_05.json",
+   "platformlar": {
+    "youtube": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    },
+    "instagram": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    },
+    "tiktok": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    }
+   }
+  },
+  {
+   "tarih": "2026-12-27",
+   "saat": "18:00",
+   "film": "Gizli-CEO-Kurye-Kapisi",
+   "tur": "short",
+   "bolum": 6,
+   "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_06.json",
+   "platformlar": {
+    "youtube": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    },
+    "instagram": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    },
+    "tiktok": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    }
+   }
+  },
+  {
+   "tarih": "2026-12-28",
+   "saat": "18:00",
+   "film": "Gizli-CEO-Kurye-Kapisi",
+   "tur": "short",
+   "bolum": 7,
+   "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_07.json",
+   "platformlar": {
+    "youtube": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    },
+    "instagram": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    },
+    "tiktok": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    }
+   }
+  },
+  {
+   "tarih": "2026-12-29",
+   "saat": "18:00",
+   "film": "Gizli-CEO-Kurye-Kapisi",
+   "tur": "short",
+   "bolum": 8,
+   "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_08.json",
+   "platformlar": {
+    "youtube": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    },
+    "instagram": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    },
+    "tiktok": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    }
+   }
+  },
+  {
+   "tarih": "2026-12-30",
+   "saat": "18:00",
+   "film": "Gizli-CEO-Kurye-Kapisi",
+   "tur": "short",
+   "bolum": 9,
+   "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_09.json",
+   "platformlar": {
+    "youtube": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    },
+    "instagram": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    },
+    "tiktok": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    }
+   }
+  },
+  {
+   "tarih": "2026-12-31",
+   "saat": "18:00",
+   "film": "Gizli-CEO-Kurye-Kapisi",
+   "tur": "short",
+   "bolum": 10,
+   "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_10.json",
+   "platformlar": {
+    "youtube": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    },
+    "instagram": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    },
+    "tiktok": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    }
+   }
+  },
+  {
+   "tarih": "2027-01-01",
+   "saat": "18:00",
+   "film": "Gizli-CEO-Kurye-Kapisi",
+   "tur": "short",
+   "bolum": 11,
+   "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_11.json",
+   "platformlar": {
+    "youtube": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    },
+    "instagram": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    },
+    "tiktok": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    }
+   }
+  },
+  {
+   "tarih": "2027-01-02",
+   "saat": "18:00",
+   "film": "Gizli-CEO-Kurye-Kapisi",
+   "tur": "short",
+   "bolum": 12,
+   "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_12.json",
+   "platformlar": {
+    "youtube": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    },
+    "instagram": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    },
+    "tiktok": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    }
+   }
+  },
+  {
+   "tarih": "2027-01-03",
+   "saat": "18:00",
+   "film": "Gizli-CEO-Kurye-Kapisi",
+   "tur": "short",
+   "bolum": 13,
+   "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_13.json",
+   "platformlar": {
+    "youtube": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    },
+    "instagram": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    },
+    "tiktok": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    }
+   }
+  },
+  {
+   "tarih": "2027-01-04",
+   "saat": "18:00",
+   "film": "Gizli-CEO-Kurye-Kapisi",
+   "tur": "short",
+   "bolum": 14,
+   "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_14.json",
+   "platformlar": {
+    "youtube": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    },
+    "instagram": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    },
+    "tiktok": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    }
+   }
+  },
+  {
+   "tarih": "2027-01-05",
+   "saat": "18:00",
+   "film": "Gizli-CEO-Kurye-Kapisi",
+   "tur": "short",
+   "bolum": 15,
+   "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_15.json",
+   "platformlar": {
+    "youtube": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    },
+    "instagram": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    },
+    "tiktok": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    }
+   }
+  },
+  {
+   "tarih": "2027-01-06",
+   "saat": "18:00",
+   "film": "Gizli-CEO-Kurye-Kapisi",
+   "tur": "uzun",
+   "parca": 1,
+   "meta": "Gizli-CEO-Kurye-Kapisi/yayin/tam_film_parca_1.json",
+   "platformlar": {
+    "youtube": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    }
+   }
+  },
+  {
+   "tarih": "2027-01-06",
+   "saat": "20:00",
+   "film": "Gizli-CEO-Kurye-Kapisi",
+   "tur": "uzun",
+   "parca": 2,
+   "meta": "Gizli-CEO-Kurye-Kapisi/yayin/tam_film_parca_2.json",
+   "platformlar": {
+    "youtube": {
+     "durum": "bekliyor",
+     "buffer_post_id": null
+    }
+   }
+  }
+ ]
+}
