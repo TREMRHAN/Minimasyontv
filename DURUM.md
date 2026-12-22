@@ -8,6 +8,6 @@
 
 ## 22 Aralık kontrolü (18:25)
 
-- Bölüm 1 YouTube ve Instagram'da yayında. TikTok video kimliği verdi, Metricool son onayı bekliyordu.
+- Bölüm 1 üç platformda da yayında (TikTok profilinden doğrulandı).
 - YouTube özel kapağı yüklenemedi (video yayında). Olası neden: kanal telefonla doğrulanmamış.
   Metricool bu durumda `ERROR` gösterir; `publicUrl` varsa video yayındadır, **yeniden paylaşma**.
