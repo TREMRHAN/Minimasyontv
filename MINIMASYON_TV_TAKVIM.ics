@@ -1,0 +1,228 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Minimasyon TV//Yayin Takvimi//TR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Minimasyon TV Yayınları
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:gizliceo-b01@minimasyontv
+DTSTAMP:20261222T000000Z
+DTSTART:20261222T150000Z
+DTEND:20261222T153000Z
+SUMMARY:🎬 Bölüm 1/15 · Gizli CEO (YouTube + Instagram + TikTok)
+DESCRIPTION:Video: Shorts/Bolum-01.mp4\nYouTube başlığı: Yeni çalışanı kapıda aşağıladılar… Kim olduğunu bilmiyorlardı 😳 | Bölüm 1\nKapaklar: kapaklar/bolum_01_youtube.jpg / kapaklar/bolum_01_instagram.jpg / kapaklar/bolum_01_tiktok.jpg\nMetinler: Gizli-CEO-Kurye-Kapisi/YAYIN.md → Bölüm 1\nDepo: https://github.com/TREMRHAN/Minimasyontv
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:🎬 Bölüm 1/15 · Gizli CEO (YouTube + Instagram + TikTok)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gizliceo-b02@minimasyontv
+DTSTAMP:20261222T000000Z
+DTSTART:20261223T150000Z
+DTEND:20261223T153000Z
+SUMMARY:🎬 Bölüm 2/15 · Gizli CEO (YouTube + Instagram + TikTok)
+DESCRIPTION:Video: Shorts/Bolum-02.mp4\nYouTube başlığı: Müdür onu gizli kutuyu açarken yakaladı… 😨 | Bölüm 2\nKapaklar: kapaklar/bolum_02_youtube.jpg / kapaklar/bolum_02_instagram.jpg / kapaklar/bolum_02_tiktok.jpg\nMetinler: Gizli-CEO-Kurye-Kapisi/YAYIN.md → Bölüm 2\nDepo: https://github.com/TREMRHAN/Minimasyontv
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:🎬 Bölüm 2/15 · Gizli CEO (YouTube + Instagram + TikTok)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gizliceo-b03@minimasyontv
+DTSTAMP:20261222T000000Z
+DTSTART:20261224T150000Z
+DTEND:20261224T153000Z
+SUMMARY:🎬 Bölüm 3/15 · Gizli CEO (YouTube + Instagram + TikTok)
+DESCRIPTION:Video: Shorts/Bolum-03.mp4\nYouTube başlığı: Telefonunu kaptılar\, hoparlöre aldılar… 📱😱 | Bölüm 3\nKapaklar: kapaklar/bolum_03_youtube.jpg / kapaklar/bolum_03_instagram.jpg / kapaklar/bolum_03_tiktok.jpg\nMetinler: Gizli-CEO-Kurye-Kapisi/YAYIN.md → Bölüm 3\nDepo: https://github.com/TREMRHAN/Minimasyontv
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:🎬 Bölüm 3/15 · Gizli CEO (YouTube + Instagram + TikTok)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gizliceo-b04@minimasyontv
+DTSTAMP:20261222T000000Z
+DTSTART:20261225T150000Z
+DTEND:20261225T153000Z
+SUMMARY:🎬 Bölüm 4/15 · Gizli CEO (YouTube + Instagram + TikTok)
+DESCRIPTION:Video: Shorts/Bolum-04.mp4\nYouTube başlığı: Onu suçlu ilan etmeyi planladılar… Ama her şeyi duydu 😶 | Bölüm 4\nKapaklar: kapaklar/bolum_04_youtube.jpg / kapaklar/bolum_04_instagram.jpg / kapaklar/bolum_04_tiktok.jpg\nMetinler: Gizli-CEO-Kurye-Kapisi/YAYIN.md → Bölüm 4\nDepo: https://github.com/TREMRHAN/Minimasyontv
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:🎬 Bölüm 4/15 · Gizli CEO (YouTube + Instagram + TikTok)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gizliceo-b05@minimasyontv
+DTSTAMP:20261222T000000Z
+DTSTART:20261226T150000Z
+DTEND:20261226T153000Z
+SUMMARY:🎬 Bölüm 5/15 · Gizli CEO (YouTube + Instagram + TikTok)
+DESCRIPTION:Video: Shorts/Bolum-05.mp4\nYouTube başlığı: Gece yarısı arşivde saklanırken yakalanmak üzereydi… 🔦 | Bölüm 5\nKapaklar: kapaklar/bolum_05_youtube.jpg / kapaklar/bolum_05_instagram.jpg / kapaklar/bolum_05_tiktok.jpg\nMetinler: Gizli-CEO-Kurye-Kapisi/YAYIN.md → Bölüm 5\nDepo: https://github.com/TREMRHAN/Minimasyontv
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:🎬 Bölüm 5/15 · Gizli CEO (YouTube + Instagram + TikTok)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gizliceo-b06@minimasyontv
+DTSTAMP:20261222T000000Z
+DTSTART:20261227T150000Z
+DTEND:20261227T153000Z
+SUMMARY:🎬 Bölüm 6/15 · Gizli CEO (YouTube + Instagram + TikTok)
+DESCRIPTION:Video: Shorts/Bolum-06.mp4\nYouTube başlığı: Kızın projesini çaldı ve patrona kendi işi gibi sundu 😡 | Bölüm 6\nKapaklar: kapaklar/bolum_06_youtube.jpg / kapaklar/bolum_06_instagram.jpg / kapaklar/bolum_06_tiktok.jpg\nMetinler: Gizli-CEO-Kurye-Kapisi/YAYIN.md → Bölüm 6\nDepo: https://github.com/TREMRHAN/Minimasyontv
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:🎬 Bölüm 6/15 · Gizli CEO (YouTube + Instagram + TikTok)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gizliceo-b07@minimasyontv
+DTSTAMP:20261222T000000Z
+DTSTART:20261228T150000Z
+DTEND:20261228T153000Z
+SUMMARY:🎬 Bölüm 7/15 · Gizli CEO (YouTube + Instagram + TikTok)
+DESCRIPTION:Video: Shorts/Bolum-07.mp4\nYouTube başlığı: Herkesin önünde müdürün arabasını yıkattılar… 🌧️ | Bölüm 7\nKapaklar: kapaklar/bolum_07_youtube.jpg / kapaklar/bolum_07_instagram.jpg / kapaklar/bolum_07_tiktok.jpg\nMetinler: Gizli-CEO-Kurye-Kapisi/YAYIN.md → Bölüm 7\nDepo: https://github.com/TREMRHAN/Minimasyontv
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:🎬 Bölüm 7/15 · Gizli CEO (YouTube + Instagram + TikTok)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gizliceo-b08@minimasyontv
+DTSTAMP:20261222T000000Z
+DTSTART:20261229T150000Z
+DTEND:20261229T153000Z
+SUMMARY:🎬 Bölüm 8/15 · Gizli CEO (YouTube + Instagram + TikTok)
+DESCRIPTION:Video: Shorts/Bolum-08.mp4\nYouTube başlığı: Müdür\, onun gerçek kimliğinden şüphelendi… 🕵️ | Bölüm 8\nKapaklar: kapaklar/bolum_08_youtube.jpg / kapaklar/bolum_08_instagram.jpg / kapaklar/bolum_08_tiktok.jpg\nMetinler: Gizli-CEO-Kurye-Kapisi/YAYIN.md → Bölüm 8\nDepo: https://github.com/TREMRHAN/Minimasyontv
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:🎬 Bölüm 8/15 · Gizli CEO (YouTube + Instagram + TikTok)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gizliceo-b09@minimasyontv
+DTSTAMP:20261222T000000Z
+DTSTART:20261230T150000Z
+DTEND:20261230T153000Z
+SUMMARY:🎬 Bölüm 9/15 · Gizli CEO (YouTube + Instagram + TikTok)
+DESCRIPTION:Video: Shorts/Bolum-09.mp4\nYouTube başlığı: Herkes ona gülerken TEK BİR KİŞİ ayağa kalktı… ✊ | Bölüm 9\nKapaklar: kapaklar/bolum_09_youtube.jpg / kapaklar/bolum_09_instagram.jpg / kapaklar/bolum_09_tiktok.jpg\nMetinler: Gizli-CEO-Kurye-Kapisi/YAYIN.md → Bölüm 9\nDepo: https://github.com/TREMRHAN/Minimasyontv
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:🎬 Bölüm 9/15 · Gizli CEO (YouTube + Instagram + TikTok)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gizliceo-b10@minimasyontv
+DTSTAMP:20261222T000000Z
+DTSTART:20261231T150000Z
+DTEND:20261231T153000Z
+SUMMARY:🎬 Bölüm 10/15 · Gizli CEO (YouTube + Instagram + TikTok)
+DESCRIPTION:Video: Shorts/Bolum-10.mp4\nYouTube başlığı: Arşivci müdüre kafa tuttu… Geri sayım başladı ⏰ | Bölüm 10\nKapaklar: kapaklar/bolum_10_youtube.jpg / kapaklar/bolum_10_instagram.jpg / kapaklar/bolum_10_tiktok.jpg\nMetinler: Gizli-CEO-Kurye-Kapisi/YAYIN.md → Bölüm 10\nDepo: https://github.com/TREMRHAN/Minimasyontv
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:🎬 Bölüm 10/15 · Gizli CEO (YouTube + Instagram + TikTok)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gizliceo-b11@minimasyontv
+DTSTAMP:20261222T000000Z
+DTSTART:20270101T150000Z
+DTEND:20270101T153000Z
+SUMMARY:🎬 Bölüm 11/15 · Gizli CEO (YouTube + Instagram + TikTok)
+DESCRIPTION:Video: Shorts/Bolum-11.mp4\nYouTube başlığı: Herkesin önünde onu HIRSIZ ilan ettiler… 😰 | Bölüm 11\nKapaklar: kapaklar/bolum_11_youtube.jpg / kapaklar/bolum_11_instagram.jpg / kapaklar/bolum_11_tiktok.jpg\nMetinler: Gizli-CEO-Kurye-Kapisi/YAYIN.md → Bölüm 11\nDepo: https://github.com/TREMRHAN/Minimasyontv
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:🎬 Bölüm 11/15 · Gizli CEO (YouTube + Instagram + TikTok)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gizliceo-b12@minimasyontv
+DTSTAMP:20261222T000000Z
+DTSTART:20270102T150000Z
+DTEND:20270102T153000Z
+SUMMARY:🎬 Bölüm 12/15 · Gizli CEO (YouTube + Instagram + TikTok)
+DESCRIPTION:Video: Shorts/Bolum-12.mp4\nYouTube başlığı: Polis onu kelepçeledi… Ama o sadece SAATE bakıyordu ⏳ | Bölüm 12\nKapaklar: kapaklar/bolum_12_youtube.jpg / kapaklar/bolum_12_instagram.jpg / kapaklar/bolum_12_tiktok.jpg\nMetinler: Gizli-CEO-Kurye-Kapisi/YAYIN.md → Bölüm 12\nDepo: https://github.com/TREMRHAN/Minimasyontv
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:🎬 Bölüm 12/15 · Gizli CEO (YouTube + Instagram + TikTok)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gizliceo-b13@minimasyontv
+DTSTAMP:20261222T000000Z
+DTSTART:20270103T150000Z
+DTEND:20270103T153000Z
+SUMMARY:🎬 Bölüm 13/15 · Gizli CEO (YouTube + Instagram + TikTok)
+DESCRIPTION:Video: Shorts/Bolum-13.mp4\nYouTube başlığı: Kapıdaki kadın onun GERÇEK KİMLİĞİNİ açıkladı 😱 | Bölüm 13\nKapaklar: kapaklar/bolum_13_youtube.jpg / kapaklar/bolum_13_instagram.jpg / kapaklar/bolum_13_tiktok.jpg\nMetinler: Gizli-CEO-Kurye-Kapisi/YAYIN.md → Bölüm 13\nDepo: https://github.com/TREMRHAN/Minimasyontv
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:🎬 Bölüm 13/15 · Gizli CEO (YouTube + Instagram + TikTok)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gizliceo-b14@minimasyontv
+DTSTAMP:20261222T000000Z
+DTSTART:20270104T150000Z
+DTEND:20270104T153000Z
+SUMMARY:🎬 Bölüm 14/15 · Gizli CEO (YouTube + Instagram + TikTok)
+DESCRIPTION:Video: Shorts/Bolum-14.mp4\nYouTube başlığı: Ve intikam saati geldi… Tek tek hesap sordu 🔥 | Bölüm 14\nKapaklar: kapaklar/bolum_14_youtube.jpg / kapaklar/bolum_14_instagram.jpg / kapaklar/bolum_14_tiktok.jpg\nMetinler: Gizli-CEO-Kurye-Kapisi/YAYIN.md → Bölüm 14\nDepo: https://github.com/TREMRHAN/Minimasyontv
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:🎬 Bölüm 14/15 · Gizli CEO (YouTube + Instagram + TikTok)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gizliceo-b15@minimasyontv
+DTSTAMP:20261222T000000Z
+DTSTART:20270105T150000Z
+DTEND:20270105T153000Z
+SUMMARY:🎬 Bölüm 15/15 · Gizli CEO (YouTube + Instagram + TikTok)
+DESCRIPTION:Video: Shorts/Bolum-15.mp4\nYouTube başlığı: Ona yaptıklarını tek tek ödettirdi… FİNAL 👑 | Bölüm 15\nKapaklar: kapaklar/bolum_15_youtube.jpg / kapaklar/bolum_15_instagram.jpg / kapaklar/bolum_15_tiktok.jpg\nMetinler: Gizli-CEO-Kurye-Kapisi/YAYIN.md → Bölüm 15\nDepo: https://github.com/TREMRHAN/Minimasyontv
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:🎬 Bölüm 15/15 · Gizli CEO (YouTube + Instagram + TikTok)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gizliceo-film1@minimasyontv
+DTSTAMP:20261222T000000Z
+DTSTART:20270106T150000Z
+DTEND:20270106T153000Z
+SUMMARY:🎥 TAM FİLM · Gizli CEO (YouTube)
+DESCRIPTION:Video: Tam-Film/Gizli-CEO-Kurye-Kapisi-TAMAMI.mp4 (elle yüklemede tek parça)\nBaşlık: GİZLİ CEO: Kurye Kapısı | TAM FİLM 1. Kısım (Türkçe Animasyon Dizi)\nKapak: kapaklar/tam_film_parca_1_youtube.jpg\nDepo: https://github.com/TREMRHAN/Minimasyontv
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:🎥 TAM FİLM · Gizli CEO (YouTube)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gizliceo-film2@minimasyontv
+DTSTAMP:20261222T000000Z
+DTSTART:20270106T170000Z
+DTEND:20270106T173000Z
+SUMMARY:🎥 Tam film 2. kısım (yalnızca 15 dk sınırı varsa)
+DESCRIPTION:Video: Tam-Film/Tam-Film-Parca-2.mp4\nBaşlık: GİZLİ CEO: Kurye Kapısı | TAM FİLM 2. Kısım (Türkçe Animasyon Dizi)\nKapak: kapaklar/tam_film_parca_2_youtube.jpg\nDepo: https://github.com/TREMRHAN/Minimasyontv
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:🎥 Tam film 2. kısım (yalnızca 15 dk sınırı varsa)
+END:VALARM
+END:VEVENT
+END:VCALENDAR
