@@ -1,5 +1,7 @@
 # Elle Yükleme Rehberi
 
+> Yayınlar Metricool ile otomatik yapılıyor. Bu rehber yalnızca yedektir; elle de yüklersen video iki kez paylaşılır.
+
 Her gün 18:00'de bir bölüm (takvim: `TAKVIM.json`). Bir bölümü yüklemek için:
 
 1. **Video:** `<Film>/Shorts/Bolum-XX.mp4` dosyasını indir (GitHub'da dosyaya tıkla → "Download raw file").

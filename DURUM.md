@@ -1,7 +1,7 @@
 # Durum
 
-**Son güncelleme:** 2026-12-21
+**Son güncelleme:** 2026-12-22
 
-- Film 1 **GİZLİ CEO: Kurye Kapısı** hazır: 15 Shorts, tam film (+2 parça), 47 kapak, 3 platform metinleri.
-- Yayın: kullanıcı videoları **elle** yüklüyor (bkz. `YUKLEME_REHBERI.md`). Buffer otomasyonu kapalı.
-- Önerilen takvim: 22 Aralık 2026 – 6 Ocak 2027, her gün 18:00. Sıradaki film 29 Aralık sonrası otomatik üretilecek.
+- Film 1 **GİZLİ CEO: Kurye Kapısı**: 47 gönderi Metricool'da zamanlandı (15 bölüm x 3 platform + tam filmin 2 kısmı).
+- Yayın: 22 Aralık 2026 - 5 Ocak 2027 her gün 18:00; tam film 6 Ocak 18:00 ve 20:00 (YouTube).
+- Sıradaki film 29 Aralık sonrası otomatik üretilecek ve zamanlanacak.
