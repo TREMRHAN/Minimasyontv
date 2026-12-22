@@ -79,6 +79,14 @@ araclar/yayin_paketi.py         kapak + metin üretici
    `URETIM.json` "devam ediyor" değilse yeni filmi üret.
 6. `DURUM.md`'yi güncelle (planlanan/yayınlanan/hata sayıları, sıradaki film), commit + `git push origin HEAD:main`.
 
+## 4b. Google Takvim
+
+Kullanıcı her yayını Google Takvim'de (birincil takvim, Europe/Istanbul) görmek istiyor. TAKVIM.json'daki her
+yayın için 18:00-18:30 arası, 30 dk önce açılır hatırlatmalı bir etkinlik oluştur; başlık
+"🎬 Minimasyon TV · <Dizi> Bölüm N/15" (uzun video: "🎥 ... TAM FİLM (YouTube)"), açıklamada platformlar,
+başlık, video/kapak yolları ve depo bağlantısı. Etkinlik kimliğini `google_takvim_etkinlik` alanına yaz;
+alanı dolu olan yayın için yeni etkinlik oluşturma (tarih değişirse `update_event` ile güncelle).
+
 ## 5. Yeni film üretimi (ayda bir film: 15 Shorts + 1 uzun yatay video)
 
 Önce `URETIM.json`'a `{"durum":"devam ediyor","baslangic":...,"film":...}` yazıp push et (çift üretimi önler).
