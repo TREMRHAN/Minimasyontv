@@ -38,16 +38,20 @@
    "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_02.json",
    "platformlar": {
     "youtube": {
-     "durum": "planlandi",
-     "metricool_uuid": "-178680785667143500"
+     "durum": "yayinlandi",
+     "metricool_uuid": "-178680785667143500",
+     "url": "https://www.youtube.com/shorts/JUfckPxOLkQ",
+     "not_": "kapak yüklenemedi"
     },
     "instagram": {
-     "durum": "planlandi",
-     "metricool_uuid": "-827197632259994270"
+     "durum": "yayinlandi",
+     "metricool_uuid": "-827197632259994270",
+     "url": "https://www.instagram.com/reel/DhS6zqsBT83/"
     },
     "tiktok": {
-     "durum": "planlandi",
-     "metricool_uuid": "8115319863523560473"
+     "durum": "yayinlandi",
+     "metricool_uuid": "8115319863523560473",
+     "url": "https://www.tiktok.com/@minimasyontv/video/7722515498998680839"
     }
    },
    "google_takvim_etkinlik": "hrjmhg614ul4058uhb2ajq0900"
