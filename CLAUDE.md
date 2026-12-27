@@ -84,8 +84,8 @@ Aşamalar (her çalıştırmada kalınan yerden devam; aşamayı URETIM.json `as
    görselleri önem sırasıyla üret; kredi hatası gelirse dur, DURUM.md'ye yaz, yenilenmeyi BEKLE. Düşük kaliteli çizimle doldurma.
    - Fiyatlar (kredi): FLUX Schnell 576x1024 = 1, Nano Banana 2.1 = 43, Nano Banana Pro = 140, Veo 3.1 Fast ve Seedance 2.0 Mini klip = 1200+.
    - Karakterler ve ana mekânlar için Nano Banana 2.1 (Google modeli, karakter tutarlılığı); tek stil referansı kullan.
-   - Yapay zekâ videosu tek klipte 300 kredi sınırını aşıyor, kullanma. Canlandırma motorla: yürüyüş, göz kırpma, dudak uyumu gerçek olacak.
-   - **Google AI Flow**: bağlayıcısı yok, doğrudan kullanılamaz. Kullanıcı kendisi Flow klibi üretip `flow-gelen/` klasörüne yüklerse kullan;
+   - Yapay zekâ videosu tek klipte 300 kredi onay sınırını aşıyor, kullanıcı onayı olmadan üretme. Canlandırma motorla: yürüyüş, göz kırpma, dudak uyumu gerçek olacak.
+   - **Google AI Flow**: bağlayıcısı yok, doğrudan kullanılamaz. Kullanıcı kendi ürettiği Flow kliplerini Google Drive'a koyarsa Drive bağlayıcısıyla alıp kullan;
      bunu bekleme ve şart koşma. Ideogram hesabı açılmamış, vidIQ kredisi 0 (31 Aralık'ta yenilenir).
 4. **test**: Bir sahnelik dikey test klibi render et, kareleri gözle incele, ilk filmden belirgin iyi değilse düzelt.
 5. **render**: 15 bölüm + tam film, Diziler §7 kalite listesi. Karakterler bölümden bölüme aynı kalmalı.
