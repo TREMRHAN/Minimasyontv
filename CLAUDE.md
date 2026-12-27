@@ -66,11 +66,21 @@ alanı dolu olan yayın için yeni etkinlik oluşturma (tarih değişirse `updat
 
 Önce `URETIM.json`'a `{"durum":"devam ediyor","baslangic":...,"film":...}` yazıp push et (çift üretimi önler).
 
-Kalite önceliği (kullanıcının isteği): **ElevenLabs** (seslendirme), **Leonardo AI** (görsel: arka plan,
-karakter kartı, kapak), Google AI Flow (bu ortamda aracı yok; kullanılamaz, atla).
-- Para harcamadan önce bakiye kontrolü: ElevenLabs `account_get_usage`, Leonardo `get_generation_cost`.
-  Bir filmin tüm repliklerini (≈15×160 kelime ≈ 15.000 karakter) karşılamıyorsa Piper (ücretsiz, `motor/ses.py`) kullan.
-  Leonardo'da tek işlem 300 krediyi geçmesin.
+**2026-12-27 KULLANICI KARARI:** "Bağlı tüm eklentileri kullanabilirsin, ElevenLabs yenilendi, Leonardo yakında
+yenilenecek, **Leonardo'yu bekle, çok kaliteli yap**." Hız değil kalite önceliklidir.
+
+Aşamalar (her çalıştırmada kalınan yerden devam; aşamayı URETIM.json `asama` alanına yaz ve push et):
+1. **senaryo**: Leonardo gerekmez, hemen yapılır. Sıradaki film: **Beyaz Önlük** (kadın başhekim, hastane; fikir havuzu #2).
+2. **ses**: ElevenLabs (Piper kullanma). Karakter başına sabit, birbirinden belirgin farklı ses; duygulu Türkçe okuma. Müzik ve
+   efektler de ElevenLabs. Önce `account_get_usage` ve `estimate_only`; aylık krediden sonraki düzeltmeler için pay bırak.
+3. **görsel**: **Leonardo yenilenene kadar BEKLE**, yerine düşük kaliteli çizim koyma. Bakiye aracı yok: tek ucuz görselle dene,
+   kredi hatası gelirse beklemeye devam et ve DURUM.md'ye yaz. Tek işlem ≤300 kredi.
+   Arka planlar, karakter kartları ve kapaklar Leonardo'dan; tek stil referansıyla tutarlı tut. İhtiyaç olursa diğer
+   bağlı eklentiler (Ideogram, Canva, Adobe, HyperFrames, vidIQ) kullanılabilir. Ücretli yükseltme veya ek kredi satın alma.
+4. **test**: Bir sahnelik dikey test klibi render et, kareleri gözle incele, ilk filmden belirgin iyi değilse düzelt.
+5. **render**: 15 bölüm + tam film, Diziler §7 kalite listesi. Karakterler bölümden bölüme aynı kalmalı.
+6. **yayın**: paket, TAKVIM, Metricool, Google Takvim.
+- Film 6 Ocak'a yetişmezse yayına ara verilir; kaliteyi düşürüp yetiştirme. İlk bölüm, 15 bölüm de bittikten sonraki gün başlar.
 - Senaryo, hikâye ve teknik kurallar: Diziler deposundaki `CLAUDE.md` + `docs/`. Senaryo onayı kapısı bu otomasyonda
   **atlanır** (kullanıcı "bana soru sorma, her şeyi otomatik yap" dedi); senaryoyu yine `<Film>/SENARYO.md`'ye yaz.
 - Yeni dizi fikri: Diziler `docs/HIKAYE_FORMULU.md` fikir havuzundan, önceki filmlerle aynı olmayan bir "gizli kimlik + intikam" hikâyesi.
@@ -79,5 +89,5 @@ karakter kartı, kapak), Google AI Flow (bu ortamda aracı yok; kullanılamaz, a
 - Tam filmi ≤15 dk ve <100 MB parçalara böl: bölüm sınırındaki anahtar karede `ffmpeg -c copy` ile kes (kayıpsız; iki geçişli concat kodlaması çöküyor).
 - Buraya kopyala: Shorts, Tam-Film, SENARYO.md; `python3 araclar/yayin_paketi.py ...` ile kapak + metinler
   (temiz kareler: motorda `altyazi_ciz` ve `ust_bant` boş fonksiyonla, `son_kart - 2.5` sn).
-- TAKVIM.json'a ekle: son yayın gününden sonraki gün başlayarak 15 gün Shorts, 16. gün uzun video.
+- TAKVIM.json'a ekle: son yayın gününden sonraki gün (film geç biterse bittiği günün ertesi) başlayarak 15 gün Shorts, 16. gün uzun video.
 - `URETIM.json` → `{"durum":"bitti",...}`. Diziler ve Minimasyontv depolarını commit + push et.
