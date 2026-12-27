@@ -21,3 +21,6 @@
 
 - Sıradaki film: **Beyaz Önlük**. Senaryo ve ElevenLabs sesleri hazırlanacak, görseller için Leonardo'nun yenilenmesi beklenecek.
 - ElevenLabs: 123.222 kredinin tamamı duruyor. vidIQ: 0 (31 Aralık'ta yenileniyor).
+- Leonardo denendi: 1 kredilik hastane koridoru görseli üretildi ve indirildi. Kalan bakiye görünmüyor.
+- ElevenLabs v4 Türkçe ses denendi (67 kredi). Kredi yalnızca ses, müzik ve efekte ayrıldı.
+- Google AI Flow'un bağlayıcısı yok; aynı ailenin Nano Banana modeli Leonardo üzerinden kullanılacak.

@@ -71,12 +71,22 @@ yenilenecek, **Leonardo'yu bekle, çok kaliteli yap**." Hız değil kalite önce
 
 Aşamalar (her çalıştırmada kalınan yerden devam; aşamayı URETIM.json `asama` alanına yaz ve push et):
 1. **senaryo**: Leonardo gerekmez, hemen yapılır. Sıradaki film: **Beyaz Önlük** (kadın başhekim, hastane; fikir havuzu #2).
-2. **ses**: ElevenLabs (Piper kullanma). Karakter başına sabit, birbirinden belirgin farklı ses; duygulu Türkçe okuma. Müzik ve
-   efektler de ElevenLabs. Önce `account_get_usage` ve `estimate_only`; aylık krediden sonraki düzeltmeler için pay bırak.
-3. **görsel**: **Leonardo yenilenene kadar BEKLE**, yerine düşük kaliteli çizim koyma. Bakiye aracı yok: tek ucuz görselle dene,
-   kredi hatası gelirse beklemeye devam et ve DURUM.md'ye yaz. Tek işlem ≤300 kredi.
-   Arka planlar, karakter kartları ve kapaklar Leonardo'dan; tek stil referansıyla tutarlı tut. İhtiyaç olursa diğer
-   bağlı eklentiler (Ideogram, Canva, Adobe, HyperFrames, vidIQ) kullanılabilir. Ücretli yükseltme veya ek kredi satın alma.
+2. **ses**: ElevenLabs `eleven_v4`, duygu etiketleriyle (`[whispers]`, `[angry]`, `[sighs]`...). Piper kullanma.
+   ElevenLabs kredisi **yalnızca ses, müzik ve efekt** içindir (kullanıcı kararı); görsel ve video üretme.
+   - Ölçülen maliyet: ~0,5 kredi/karakter. 15 bölümün konuşması tek okumada ~10-15 bin kredi; önemli replikleri 2-3 kez okut, iyisini seç.
+   - Her üretimde `generations_count: 1` ver (varsayılan 2). Sonuçtaki kelime zamanları dudak uyumu ve altyazı için kullanılır.
+   - İndirme: `elevenlabsusercontent.com` kapalı, `fallback_download_url` (storage.googleapis.com) çalışıyor. Bağlantı ~1 günde ölür, hemen indir.
+   - Aday sesler (açıklamalarına göre seçildi, kısa denemeyle kesinleştir): kahraman kadın Kardelen `LvFxTamtOiqhqMaPwk9Z`,
+     ana kötü Berke `pLRG7lVmCR16OfhJ0xqr`, zorba kadın Gizem `9qwBNIvACdPAhDJU7Ig6`, genç müttefik Ece `YiR3ST2hNpvQuEZqRYxr`,
+     bilge yaşlı Seyfullah `mF7tIc9VLrznhGooGjaT`, ifşacı Tuğba `u2UvvoWuS0Ar8UBrfiz7`.
+3. **görsel**: Leonardo. 27 Aralık'ta 1 kredilik deneme görseli üretildi ve indirildi (`cdn.leonardo.ai` artık açık).
+   Bakiye aracı yok ve **ucuz denemenin geçmesi yenilendiği anlamına gelmez**. Senaryo ve sesler bitince filme gerçekten gereken
+   görselleri önem sırasıyla üret; kredi hatası gelirse dur, DURUM.md'ye yaz, yenilenmeyi BEKLE. Düşük kaliteli çizimle doldurma.
+   - Fiyatlar (kredi): FLUX Schnell 576x1024 = 1, Nano Banana 2.1 = 43, Nano Banana Pro = 140, Veo 3.1 Fast ve Seedance 2.0 Mini klip = 1200+.
+   - Karakterler ve ana mekânlar için Nano Banana 2.1 (Google modeli, karakter tutarlılığı); tek stil referansı kullan.
+   - Yapay zekâ videosu tek klipte 300 kredi sınırını aşıyor, kullanma. Canlandırma motorla: yürüyüş, göz kırpma, dudak uyumu gerçek olacak.
+   - **Google AI Flow**: bağlayıcısı yok, doğrudan kullanılamaz. Kullanıcı kendisi Flow klibi üretip `flow-gelen/` klasörüne yüklerse kullan;
+     bunu bekleme ve şart koşma. Ideogram hesabı açılmamış, vidIQ kredisi 0 (31 Aralık'ta yenilenir).
 4. **test**: Bir sahnelik dikey test klibi render et, kareleri gözle incele, ilk filmden belirgin iyi değilse düzelt.
 5. **render**: 15 bölüm + tam film, Diziler §7 kalite listesi. Karakterler bölümden bölüme aynı kalmalı.
 6. **yayın**: paket, TAKVIM, Metricool, Google Takvim.
