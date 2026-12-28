@@ -1,6 +1,6 @@
 # Durum
 
-**Son güncelleme:** 2026-12-27
+**Son güncelleme:** 2026-12-28
 
 - Film 1 **GİZLİ CEO: Kurye Kapısı**: 47 gönderi Metricool'da zamanlandı (15 bölüm x 3 platform + tam filmin 2 kısmı).
 - Yayın: 22 Aralık 2026 - 5 Ocak 2027 her gün 18:00; tam film 6 Ocak 18:00 ve 20:00 (YouTube).
@@ -24,3 +24,9 @@
 - Leonardo denendi: 1 kredilik hastane koridoru görseli üretildi ve indirildi. Kalan bakiye görünmüyor.
 - ElevenLabs v4 Türkçe ses denendi (67 kredi). Kredi yalnızca ses, müzik ve efekte ayrıldı.
 - Google AI Flow'un bağlayıcısı yok; aynı ailenin Nano Banana modeli Leonardo üzerinden kullanılacak.
+
+## 28 Aralık kontrolü (14:19)
+
+- Bölüm 3, 4, 5 ve 6 üç platformda da yayında (YouTube özel kapakları yine yüklenemedi). Bölüm 7 bugün 18:00 için sırada.
+- Ideogram hesabı açıldı, ancak üretim kredisi yok (deneme 6 kredi istiyor, reddediliyor). Film onsuz ilerliyor.
+- **Beyaz Önlük** başladı: 15 bölümlük senaryo hazır, sıradaki aşama ElevenLabs sesleri.
