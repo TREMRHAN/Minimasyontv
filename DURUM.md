@@ -29,4 +29,8 @@
 
 - Bölüm 3, 4, 5 ve 6 üç platformda da yayında (YouTube özel kapakları yine yüklenemedi). Bölüm 7 bugün 18:00 için sırada.
 - Ideogram hesabı açıldı, ancak üretim kredisi yok (deneme 6 kredi istiyor, reddediliyor). Film onsuz ilerliyor.
-- **Beyaz Önlük** başladı: 15 bölümlük senaryo hazır, sıradaki aşama ElevenLabs sesleri.
+- **Beyaz Önlük** başladı: 15 bölümlük senaryo hazır.
+- **Ses aşaması bitti:** 12 karakterin 339 repliği, 6 müzik, 39 efekt/ortam kaydı ve adım sesleri ElevenLabs ile üretildi.
+  Süre provasında 15 bölümün hepsi 93-110 saniye arasında. Miksaj denetlendi (yaklaşık -14 LUFS, konuşma arka plandan ortanca 14 dB yüksek).
+- **Görsel aşaması bekliyor:** Leonardo "Insufficient tokens" hatası verdi, kredi henüz yenilenmemiş; satın alınmadı.
+  28 görsellik sıralı istek listesi hazır (yaklaşık 2.760 kredi): Diziler `Beyaz-Onluk/gorsel/ISTEKLER.json`. Her günlük çalıştırmada yeniden denenecek.

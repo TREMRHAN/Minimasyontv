@@ -76,17 +76,18 @@ Aşamalar (her çalıştırmada kalınan yerden devam; aşamayı URETIM.json `as
    - Ölçülen maliyet: ~0,5 kredi/karakter. 15 bölümün konuşması tek okumada ~10-15 bin kredi; önemli replikleri 2-3 kez okut, iyisini seç.
    - Her üretimde `generations_count: 1` ver (varsayılan 2). Sonuçtaki kelime zamanları dudak uyumu ve altyazı için kullanılır.
    - İndirme: `elevenlabsusercontent.com` kapalı, `fallback_download_url` (storage.googleapis.com) çalışıyor. Bağlantı ~1 günde ölür, hemen indir.
-   - Aday sesler (açıklamalarına göre seçildi, kısa denemeyle kesinleştir): kahraman kadın Kardelen `LvFxTamtOiqhqMaPwk9Z`,
-     ana kötü Berke `pLRG7lVmCR16OfhJ0xqr`, zorba kadın Gizem `9qwBNIvACdPAhDJU7Ig6`, genç müttefik Ece `YiR3ST2hNpvQuEZqRYxr`,
-     bilge yaşlı Seyfullah `mF7tIc9VLrznhGooGjaT`, ifşacı Tuğba `u2UvvoWuS0Ar8UBrfiz7`.
+   - Kesinleşen Beyaz Önlük kadrosu ve ses kimlikleri: Diziler `Beyaz-Onluk/ses/zamanlar.json` (`voice_id`); aynı karakter hep aynı ses.
+   - Durum sorgusunu tek çağrıda 10+ `session_id` ile yap: sonuç dosyaya yazılır, bağlamı doldurmaz.
+   - Müzik `eleven_music_v2_5` (2 dk = 900 kredi), efekt `eleven_text_to_sound_v3` (saniyesi ~1,7 kredi). Üretilen kayıtlar yeni filmlerde de kullanılabilir.
 3. **görsel**: Leonardo. 27 Aralık'ta 1 kredilik deneme görseli üretildi ve indirildi (`cdn.leonardo.ai` artık açık).
    Bakiye aracı yok ve **ucuz denemenin geçmesi yenilendiği anlamına gelmez**. Senaryo ve sesler bitince filme gerçekten gereken
    görselleri önem sırasıyla üret; kredi hatası gelirse dur, DURUM.md'ye yaz, yenilenmeyi BEKLE. Düşük kaliteli çizimle doldurma.
-   - Fiyatlar (kredi): FLUX Schnell 576x1024 = 1, Nano Banana 2.1 = 43, Nano Banana Pro = 140, Veo 3.1 Fast ve Seedance 2.0 Mini klip = 1200+.
+   - Fiyatlar (kredi): FLUX Schnell 576x1024 = 1, Nano Banana 2.1 = 43 (2752x1536 = 64, 5504x3072 = 145), Nano Banana Pro = 140, Veo 3.1 Fast ve Seedance 2.0 Mini klip = 1200+.
    - Karakterler ve ana mekânlar için Nano Banana 2.1 (Google modeli, karakter tutarlılığı); tek stil referansı kullan.
+   - Beyaz Önlük istek listesi hazır: Diziler `Beyaz-Onluk/gorsel/ISTEKLER.json` (28 görsel, sıralı, ~2.760 kredi). 28 Aralık'ta kredi yetersizdi.
    - Yapay zekâ videosu tek klipte 300 kredi onay sınırını aşıyor, kullanıcı onayı olmadan üretme. Canlandırma motorla: yürüyüş, göz kırpma, dudak uyumu gerçek olacak.
    - **Google AI Flow**: bağlayıcısı yok, doğrudan kullanılamaz. Kullanıcı kendi ürettiği Flow kliplerini Google Drive'a koyarsa Drive bağlayıcısıyla alıp kullan;
-     bunu bekleme ve şart koşma. Ideogram hesabı açılmamış, vidIQ kredisi 0 (31 Aralık'ta yenilenir).
+     bunu bekleme ve şart koşma. Ideogram hesabı bağlı ama üretim kredisi yok (satın alma), vidIQ kredisi 0 (31 Aralık'ta yenilenir).
 4. **test**: Bir sahnelik dikey test klibi render et, kareleri gözle incele, ilk filmden belirgin iyi değilse düzelt.
 5. **render**: 15 bölüm + tam film, Diziler §7 kalite listesi. Karakterler bölümden bölüme aynı kalmalı.
 6. **yayın**: paket, TAKVIM, Metricool, Google Takvim.

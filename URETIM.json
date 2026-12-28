@@ -3,8 +3,10 @@
  "film": "Beyaz Önlük",
  "klasor": "Beyaz-Onluk",
  "baslangic": "2026-12-28",
- "asama": "ses",
+ "asama": "görsel",
  "tamamlanan": [
-  "senaryo"
- ]
+  "senaryo",
+  "ses"
+ ],
+ "bekleyen": "Leonardo kredisi (28 Aralık 14:35: Insufficient tokens). Her çalıştırmada Diziler/Beyaz-Onluk/gorsel/ISTEKLER.json listesindeki ilk 'bekliyor' görselle dene."
 }
