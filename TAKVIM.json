@@ -1,405 +1,423 @@
 {
-  "saat_dilimi": "Europe/Istanbul",
-  "utc_ofset": "+03:00",
-  "yayin": [
-    {
-      "tarih": "2026-12-22",
-      "saat": "18:00",
-      "film": "Gizli-CEO-Kurye-Kapisi",
-      "tur": "short",
-      "bolum": 1,
-      "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_01.json",
-      "platformlar": {
-        "youtube": {
-          "durum": "yayinlandi",
-          "metricool_uuid": "-5281854098340557703",
-          "url": "https://www.youtube.com/shorts/vnChARZAoKM",
-          "not_": "kapak yüklenemedi"
-        },
-        "instagram": {
-          "durum": "yayinlandi",
-          "metricool_uuid": "5547085710500447588",
-          "url": "https://www.instagram.com/reel/DhQVczOBS7m/"
-        },
-        "tiktok": {
-          "durum": "yayinlandi",
-          "metricool_uuid": "-272148757270999345",
-          "url": "https://www.tiktok.com/@minimasyontv/video/7722147064540351765"
-        }
-      },
-      "google_takvim_etkinlik": "tqhnj26e815bfu776sbbnoj55c"
+ "saat_dilimi": "Europe/Istanbul",
+ "utc_ofset": "+03:00",
+ "yayin": [
+  {
+   "tarih": "2026-12-22",
+   "saat": "18:00",
+   "film": "Gizli-CEO-Kurye-Kapisi",
+   "tur": "short",
+   "bolum": 1,
+   "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_01.json",
+   "platformlar": {
+    "youtube": {
+     "durum": "yayinlandi",
+     "metricool_uuid": "-5281854098340557703",
+     "url": "https://www.youtube.com/shorts/vnChARZAoKM",
+     "not_": "kapak yüklenemedi"
     },
-    {
-      "tarih": "2026-12-23",
-      "saat": "18:00",
-      "film": "Gizli-CEO-Kurye-Kapisi",
-      "tur": "short",
-      "bolum": 2,
-      "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_02.json",
-      "platformlar": {
-        "youtube": {
-          "durum": "yayinlandi",
-          "metricool_uuid": "-178680785667143500",
-          "url": "https://www.youtube.com/shorts/JUfckPxOLkQ",
-          "not_": "kapak yüklenemedi"
-        },
-        "instagram": {
-          "durum": "yayinlandi",
-          "metricool_uuid": "-827197632259994270",
-          "url": "https://www.instagram.com/reel/DhS6zqsBT83/"
-        },
-        "tiktok": {
-          "durum": "yayinlandi",
-          "metricool_uuid": "8115319863523560473",
-          "url": "https://www.tiktok.com/@minimasyontv/video/7722515498998680839"
-        }
-      },
-      "google_takvim_etkinlik": "hrjmhg614ul4058uhb2ajq0900"
+    "instagram": {
+     "durum": "yayinlandi",
+     "metricool_uuid": "5547085710500447588",
+     "url": "https://www.instagram.com/reel/DhQVczOBS7m/"
     },
-    {
-      "tarih": "2026-12-24",
-      "saat": "18:00",
-      "film": "Gizli-CEO-Kurye-Kapisi",
-      "tur": "short",
-      "bolum": 3,
-      "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_03.json",
-      "platformlar": {
-        "youtube": {
-          "durum": "yayinlandi",
-          "metricool_uuid": "1411005344111936869",
-          "url": "https://www.youtube.com/shorts/XLAzmx8y19U",
-          "not_": "kapak yüklenemedi"
-        },
-        "instagram": {
-          "durum": "yayinlandi",
-          "metricool_uuid": "-5109878698948867615",
-          "url": "https://www.instagram.com/reel/DhVe8OLxCek/"
-        },
-        "tiktok": {
-          "durum": "yayinlandi",
-          "metricool_uuid": "1338134475987828771",
-          "url": "https://www.tiktok.com/@minimasyontv/video/7722887576905944321"
-        }
-      },
-      "google_takvim_etkinlik": "p9vs201aghl98b7p00lomu9tg0"
-    },
-    {
-      "tarih": "2026-12-25",
-      "saat": "18:00",
-      "film": "Gizli-CEO-Kurye-Kapisi",
-      "tur": "short",
-      "bolum": 4,
-      "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_04.json",
-      "platformlar": {
-        "youtube": {
-          "durum": "yayinlandi",
-          "metricool_uuid": "-8762328118321786891",
-          "url": "https://www.youtube.com/shorts/V4NXLz_MgKU",
-          "not_": "kapak yüklenemedi"
-        },
-        "instagram": {
-          "durum": "yayinlandi",
-          "metricool_uuid": "1104078489126586324",
-          "url": "https://www.instagram.com/reel/DhYD-UqhIFJ/"
-        },
-        "tiktok": {
-          "durum": "yayinlandi",
-          "metricool_uuid": "2033376312660348857",
-          "url": "https://www.tiktok.com/@minimasyontv/video/7723258474011905301"
-        }
-      },
-      "google_takvim_etkinlik": "1lj9cdsk8cuc3f7clpu8bf43cs"
-    },
-    {
-      "tarih": "2026-12-26",
-      "saat": "18:00",
-      "film": "Gizli-CEO-Kurye-Kapisi",
-      "tur": "short",
-      "bolum": 5,
-      "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_05.json",
-      "platformlar": {
-        "youtube": {
-          "durum": "yayinlandi",
-          "metricool_uuid": "-4098702327648335916",
-          "url": "https://www.youtube.com/shorts/VNRftr8dYOU",
-          "not_": "kapak yüklenemedi"
-        },
-        "instagram": {
-          "durum": "yayinlandi",
-          "metricool_uuid": "5215792165941888369",
-          "url": "https://www.instagram.com/reel/Dhao0r1uI0E/"
-        },
-        "tiktok": {
-          "durum": "yayinlandi",
-          "metricool_uuid": "-5051150054293027524",
-          "url": "https://www.tiktok.com/@minimasyontv/video/7723629677805571348"
-        }
-      },
-      "google_takvim_etkinlik": "mohahfbvf9gr8od1s5k5it8d50"
-    },
-    {
-      "tarih": "2026-12-27",
-      "saat": "18:00",
-      "film": "Gizli-CEO-Kurye-Kapisi",
-      "tur": "short",
-      "bolum": 6,
-      "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_06.json",
-      "platformlar": {
-        "youtube": {
-          "durum": "yayinlandi",
-          "metricool_uuid": "-5787827694178383888",
-          "url": "https://www.youtube.com/shorts/ssDAHVZ1k-Q",
-          "not_": "kapak yüklenemedi"
-        },
-        "instagram": {
-          "durum": "yayinlandi",
-          "metricool_uuid": "5472933882680395797",
-          "url": "https://www.instagram.com/reel/DhdNT3zinEG/"
-        },
-        "tiktok": {
-          "durum": "yayinlandi",
-          "metricool_uuid": "-6658030260986429243",
-          "url": "https://www.tiktok.com/@minimasyontv/video/7724000824552344840"
-        }
-      },
-      "google_takvim_etkinlik": "ll0ed5duken6a71easf7gubeos"
-    },
-    {
-      "tarih": "2026-12-28",
-      "saat": "18:00",
-      "film": "Gizli-CEO-Kurye-Kapisi",
-      "tur": "short",
-      "bolum": 7,
-      "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_07.json",
-      "platformlar": {
-        "youtube": {
-          "durum": "planlandi",
-          "metricool_uuid": "-6999292187839607729"
-        },
-        "instagram": {
-          "durum": "planlandi",
-          "metricool_uuid": "-3128369385375448813"
-        },
-        "tiktok": {
-          "durum": "planlandi",
-          "metricool_uuid": "139307570197055420"
-        }
-      },
-      "google_takvim_etkinlik": "gegca3shkl4vgrktp52mccfd3s"
-    },
-    {
-      "tarih": "2026-12-29",
-      "saat": "18:00",
-      "film": "Gizli-CEO-Kurye-Kapisi",
-      "tur": "short",
-      "bolum": 8,
-      "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_08.json",
-      "platformlar": {
-        "youtube": {
-          "durum": "planlandi",
-          "metricool_uuid": "-730282831351100726"
-        },
-        "instagram": {
-          "durum": "planlandi",
-          "metricool_uuid": "7493864391520109914"
-        },
-        "tiktok": {
-          "durum": "planlandi",
-          "metricool_uuid": "-6593631115776602287"
-        }
-      },
-      "google_takvim_etkinlik": "ke006mc5trv1eujsj26e425vqg"
-    },
-    {
-      "tarih": "2026-12-30",
-      "saat": "18:00",
-      "film": "Gizli-CEO-Kurye-Kapisi",
-      "tur": "short",
-      "bolum": 9,
-      "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_09.json",
-      "platformlar": {
-        "youtube": {
-          "durum": "planlandi",
-          "metricool_uuid": "1698415558707333229"
-        },
-        "instagram": {
-          "durum": "planlandi",
-          "metricool_uuid": "-6417102913121530577"
-        },
-        "tiktok": {
-          "durum": "planlandi",
-          "metricool_uuid": "-7262430324251082674"
-        }
-      },
-      "google_takvim_etkinlik": "mklqqnik7th0cl9njvunbqokjg"
-    },
-    {
-      "tarih": "2026-12-31",
-      "saat": "18:00",
-      "film": "Gizli-CEO-Kurye-Kapisi",
-      "tur": "short",
-      "bolum": 10,
-      "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_10.json",
-      "platformlar": {
-        "youtube": {
-          "durum": "planlandi",
-          "metricool_uuid": "-3063997514569724130"
-        },
-        "instagram": {
-          "durum": "planlandi",
-          "metricool_uuid": "2222707374039188236"
-        },
-        "tiktok": {
-          "durum": "planlandi",
-          "metricool_uuid": "-6732372648254880485"
-        }
-      },
-      "google_takvim_etkinlik": "4ki8esb634crg9blhtrds2q4ac"
-    },
-    {
-      "tarih": "2027-01-01",
-      "saat": "18:00",
-      "film": "Gizli-CEO-Kurye-Kapisi",
-      "tur": "short",
-      "bolum": 11,
-      "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_11.json",
-      "platformlar": {
-        "youtube": {
-          "durum": "planlandi",
-          "metricool_uuid": "6816445463748691641"
-        },
-        "instagram": {
-          "durum": "planlandi",
-          "metricool_uuid": "4978165714890934177"
-        },
-        "tiktok": {
-          "durum": "planlandi",
-          "metricool_uuid": "-6763004554016437667"
-        }
-      },
-      "google_takvim_etkinlik": "kdivkah8fvf2klr9cho333aqfc"
-    },
-    {
-      "tarih": "2027-01-02",
-      "saat": "18:00",
-      "film": "Gizli-CEO-Kurye-Kapisi",
-      "tur": "short",
-      "bolum": 12,
-      "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_12.json",
-      "platformlar": {
-        "youtube": {
-          "durum": "planlandi",
-          "metricool_uuid": "-3500035329889775856"
-        },
-        "instagram": {
-          "durum": "planlandi",
-          "metricool_uuid": "6482493037112020289"
-        },
-        "tiktok": {
-          "durum": "planlandi",
-          "metricool_uuid": "2260892828112408277"
-        }
-      },
-      "google_takvim_etkinlik": "hq5sf25bv7io26umshpogme75g"
-    },
-    {
-      "tarih": "2027-01-03",
-      "saat": "18:00",
-      "film": "Gizli-CEO-Kurye-Kapisi",
-      "tur": "short",
-      "bolum": 13,
-      "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_13.json",
-      "platformlar": {
-        "youtube": {
-          "durum": "planlandi",
-          "metricool_uuid": "-9103104249487733355"
-        },
-        "instagram": {
-          "durum": "planlandi",
-          "metricool_uuid": "4088570578018649496"
-        },
-        "tiktok": {
-          "durum": "planlandi",
-          "metricool_uuid": "3327174253143998555"
-        }
-      },
-      "google_takvim_etkinlik": "viks9smbnvc451s4bm7al9bb98"
-    },
-    {
-      "tarih": "2027-01-04",
-      "saat": "18:00",
-      "film": "Gizli-CEO-Kurye-Kapisi",
-      "tur": "short",
-      "bolum": 14,
-      "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_14.json",
-      "platformlar": {
-        "youtube": {
-          "durum": "planlandi",
-          "metricool_uuid": "-3992885490745259337"
-        },
-        "instagram": {
-          "durum": "planlandi",
-          "metricool_uuid": "6606439715867346089"
-        },
-        "tiktok": {
-          "durum": "planlandi",
-          "metricool_uuid": "-1554424855665687664"
-        }
-      },
-      "google_takvim_etkinlik": "17clumj5329agn2g47nmd4efpo"
-    },
-    {
-      "tarih": "2027-01-05",
-      "saat": "18:00",
-      "film": "Gizli-CEO-Kurye-Kapisi",
-      "tur": "short",
-      "bolum": 15,
-      "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_15.json",
-      "platformlar": {
-        "youtube": {
-          "durum": "planlandi",
-          "metricool_uuid": "-3605229438472138797"
-        },
-        "instagram": {
-          "durum": "planlandi",
-          "metricool_uuid": "-7567195653446680402"
-        },
-        "tiktok": {
-          "durum": "planlandi",
-          "metricool_uuid": "1539029264912368455"
-        }
-      },
-      "google_takvim_etkinlik": "d2bc5uf0jrtglokn8og5nt4spc"
-    },
-    {
-      "tarih": "2027-01-06",
-      "saat": "18:00",
-      "film": "Gizli-CEO-Kurye-Kapisi",
-      "tur": "uzun",
-      "parca": 1,
-      "meta": "Gizli-CEO-Kurye-Kapisi/yayin/tam_film_parca_1.json",
-      "platformlar": {
-        "youtube": {
-          "durum": "planlandi",
-          "metricool_uuid": "-9218846949348588338"
-        }
-      },
-      "google_takvim_etkinlik": "cjbsn7a75qlubn0g5a29923j3g"
-    },
-    {
-      "tarih": "2027-01-06",
-      "saat": "20:00",
-      "film": "Gizli-CEO-Kurye-Kapisi",
-      "tur": "uzun",
-      "parca": 2,
-      "meta": "Gizli-CEO-Kurye-Kapisi/yayin/tam_film_parca_2.json",
-      "platformlar": {
-        "youtube": {
-          "durum": "planlandi",
-          "metricool_uuid": "-6451361389022917727"
-        }
-      },
-      "google_takvim_etkinlik": "cjbsn7a75qlubn0g5a29923j3g"
+    "tiktok": {
+     "durum": "yayinlandi",
+     "metricool_uuid": "-272148757270999345",
+     "url": "https://www.tiktok.com/@minimasyontv/video/7722147064540351765"
     }
-  ]
+   },
+   "google_takvim_etkinlik": "tqhnj26e815bfu776sbbnoj55c"
+  },
+  {
+   "tarih": "2026-12-23",
+   "saat": "18:00",
+   "film": "Gizli-CEO-Kurye-Kapisi",
+   "tur": "short",
+   "bolum": 2,
+   "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_02.json",
+   "platformlar": {
+    "youtube": {
+     "durum": "yayinlandi",
+     "metricool_uuid": "-178680785667143500",
+     "url": "https://www.youtube.com/shorts/JUfckPxOLkQ",
+     "not_": "kapak yüklenemedi"
+    },
+    "instagram": {
+     "durum": "yayinlandi",
+     "metricool_uuid": "-827197632259994270",
+     "url": "https://www.instagram.com/reel/DhS6zqsBT83/"
+    },
+    "tiktok": {
+     "durum": "yayinlandi",
+     "metricool_uuid": "8115319863523560473",
+     "url": "https://www.tiktok.com/@minimasyontv/video/7722515498998680839"
+    }
+   },
+   "google_takvim_etkinlik": "hrjmhg614ul4058uhb2ajq0900"
+  },
+  {
+   "tarih": "2026-12-24",
+   "saat": "18:00",
+   "film": "Gizli-CEO-Kurye-Kapisi",
+   "tur": "short",
+   "bolum": 3,
+   "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_03.json",
+   "platformlar": {
+    "youtube": {
+     "durum": "yayinlandi",
+     "metricool_uuid": "1411005344111936869",
+     "url": "https://www.youtube.com/shorts/XLAzmx8y19U",
+     "not_": "kapak yüklenemedi"
+    },
+    "instagram": {
+     "durum": "yayinlandi",
+     "metricool_uuid": "-5109878698948867615",
+     "url": "https://www.instagram.com/reel/DhVe8OLxCek/"
+    },
+    "tiktok": {
+     "durum": "yayinlandi",
+     "metricool_uuid": "1338134475987828771",
+     "url": "https://www.tiktok.com/@minimasyontv/video/7722887576905944321"
+    }
+   },
+   "google_takvim_etkinlik": "p9vs201aghl98b7p00lomu9tg0"
+  },
+  {
+   "tarih": "2026-12-25",
+   "saat": "18:00",
+   "film": "Gizli-CEO-Kurye-Kapisi",
+   "tur": "short",
+   "bolum": 4,
+   "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_04.json",
+   "platformlar": {
+    "youtube": {
+     "durum": "yayinlandi",
+     "metricool_uuid": "-8762328118321786891",
+     "url": "https://www.youtube.com/shorts/V4NXLz_MgKU",
+     "not_": "kapak yüklenemedi"
+    },
+    "instagram": {
+     "durum": "yayinlandi",
+     "metricool_uuid": "1104078489126586324",
+     "url": "https://www.instagram.com/reel/DhYD-UqhIFJ/"
+    },
+    "tiktok": {
+     "durum": "yayinlandi",
+     "metricool_uuid": "2033376312660348857",
+     "url": "https://www.tiktok.com/@minimasyontv/video/7723258474011905301"
+    }
+   },
+   "google_takvim_etkinlik": "1lj9cdsk8cuc3f7clpu8bf43cs"
+  },
+  {
+   "tarih": "2026-12-26",
+   "saat": "18:00",
+   "film": "Gizli-CEO-Kurye-Kapisi",
+   "tur": "short",
+   "bolum": 5,
+   "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_05.json",
+   "platformlar": {
+    "youtube": {
+     "durum": "yayinlandi",
+     "metricool_uuid": "-4098702327648335916",
+     "url": "https://www.youtube.com/shorts/VNRftr8dYOU",
+     "not_": "kapak yüklenemedi"
+    },
+    "instagram": {
+     "durum": "yayinlandi",
+     "metricool_uuid": "5215792165941888369",
+     "url": "https://www.instagram.com/reel/Dhao0r1uI0E/"
+    },
+    "tiktok": {
+     "durum": "yayinlandi",
+     "metricool_uuid": "-5051150054293027524",
+     "url": "https://www.tiktok.com/@minimasyontv/video/7723629677805571348"
+    }
+   },
+   "google_takvim_etkinlik": "mohahfbvf9gr8od1s5k5it8d50"
+  },
+  {
+   "tarih": "2026-12-27",
+   "saat": "18:00",
+   "film": "Gizli-CEO-Kurye-Kapisi",
+   "tur": "short",
+   "bolum": 6,
+   "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_06.json",
+   "platformlar": {
+    "youtube": {
+     "durum": "yayinlandi",
+     "metricool_uuid": "-5787827694178383888",
+     "url": "https://www.youtube.com/shorts/ssDAHVZ1k-Q",
+     "not_": "kapak yüklenemedi"
+    },
+    "instagram": {
+     "durum": "yayinlandi",
+     "metricool_uuid": "5472933882680395797",
+     "url": "https://www.instagram.com/reel/DhdNT3zinEG/"
+    },
+    "tiktok": {
+     "durum": "yayinlandi",
+     "metricool_uuid": "-6658030260986429243",
+     "url": "https://www.tiktok.com/@minimasyontv/video/7724000824552344840"
+    }
+   },
+   "google_takvim_etkinlik": "ll0ed5duken6a71easf7gubeos"
+  },
+  {
+   "tarih": "2026-12-28",
+   "saat": "18:00",
+   "film": "Gizli-CEO-Kurye-Kapisi",
+   "tur": "short",
+   "bolum": 7,
+   "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_07.json",
+   "platformlar": {
+    "youtube": {
+     "durum": "yayinlandi",
+     "metricool_uuid": "-6999292187839607729",
+     "url": "https://www.youtube.com/shorts/JBfd478pbtY",
+     "not_": "kapak yüklenemedi"
+    },
+    "instagram": {
+     "durum": "yayinlandi",
+     "metricool_uuid": "-3128369385375448813",
+     "url": "https://www.instagram.com/reel/DhfyotihAK_/"
+    },
+    "tiktok": {
+     "durum": "yayinlandi",
+     "metricool_uuid": "139307570197055420",
+     "url": "https://www.tiktok.com/@minimasyontv/video/7724372263599934740"
+    }
+   },
+   "google_takvim_etkinlik": "gegca3shkl4vgrktp52mccfd3s"
+  },
+  {
+   "tarih": "2026-12-29",
+   "saat": "18:00",
+   "film": "Gizli-CEO-Kurye-Kapisi",
+   "tur": "short",
+   "bolum": 8,
+   "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_08.json",
+   "platformlar": {
+    "youtube": {
+     "durum": "yayinlandi",
+     "metricool_uuid": "-730282831351100726",
+     "url": "https://www.youtube.com/shorts/DLrGIiYY90M",
+     "not_": "kapak yüklenemedi"
+    },
+    "instagram": {
+     "durum": "yayinlandi",
+     "metricool_uuid": "7493864391520109914",
+     "url": "https://www.instagram.com/reel/DhiXdJgILpU/"
+    },
+    "tiktok": {
+     "durum": "yayinlandi",
+     "metricool_uuid": "-6593631115776602287",
+     "url": "https://www.tiktok.com/@minimasyontv/video/7724741779198709013"
+    }
+   },
+   "google_takvim_etkinlik": "ke006mc5trv1eujsj26e425vqg"
+  },
+  {
+   "tarih": "2026-12-30",
+   "saat": "18:00",
+   "film": "Gizli-CEO-Kurye-Kapisi",
+   "tur": "short",
+   "bolum": 9,
+   "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_09.json",
+   "platformlar": {
+    "youtube": {
+     "durum": "hata",
+     "metricool_uuid": "1698415558707333229",
+     "neden": "Metricool ücretsiz plan sınırı: ayda yaklaşık 4 YouTube videosu. YouTube'da yayında değil."
+    },
+    "instagram": {
+     "durum": "yayinlandi",
+     "metricool_uuid": "-6417102913121530577",
+     "url": "https://www.instagram.com/reel/Dhk8RHoAjR3/"
+    },
+    "tiktok": {
+     "durum": "yayinlandi",
+     "metricool_uuid": "-7262430324251082674",
+     "url": "https://www.tiktok.com/@minimasyontv/video/7725114474990013714"
+    }
+   },
+   "google_takvim_etkinlik": "mklqqnik7th0cl9njvunbqokjg"
+  },
+  {
+   "tarih": "2026-12-31",
+   "saat": "18:00",
+   "film": "Gizli-CEO-Kurye-Kapisi",
+   "tur": "short",
+   "bolum": 10,
+   "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_10.json",
+   "platformlar": {
+    "youtube": {
+     "durum": "hata",
+     "metricool_uuid": "-3063997514569724130",
+     "neden": "Metricool ücretsiz plan sınırı: ayda yaklaşık 4 YouTube videosu. YouTube'da yayında değil."
+    },
+    "instagram": {
+     "durum": "yayinlandi",
+     "metricool_uuid": "2222707374039188236",
+     "url": "https://www.instagram.com/reel/DhnhLDSFtMV/"
+    },
+    "tiktok": {
+     "durum": "yayinlandi",
+     "metricool_uuid": "-6732372648254880485",
+     "url": "https://www.tiktok.com/@minimasyontv/video/7725485329070820629"
+    }
+   },
+   "google_takvim_etkinlik": "4ki8esb634crg9blhtrds2q4ac"
+  },
+  {
+   "tarih": "2027-01-01",
+   "saat": "18:00",
+   "film": "Gizli-CEO-Kurye-Kapisi",
+   "tur": "short",
+   "bolum": 11,
+   "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_11.json",
+   "platformlar": {
+    "youtube": {
+     "durum": "yayinlandi",
+     "metricool_uuid": "6816445463748691641",
+     "url": "https://www.youtube.com/shorts/mV-0ydie5f8",
+     "not_": "kapak yüklenemedi"
+    },
+    "instagram": {
+     "durum": "yayinlandi",
+     "metricool_uuid": "4978165714890934177",
+     "url": "https://www.instagram.com/reel/DhqF2fIPZhv/"
+    },
+    "tiktok": {
+     "durum": "yayinlandi",
+     "metricool_uuid": "-6763004554016437667",
+     "url": "https://www.tiktok.com/@minimasyontv/video/7725856569586386965"
+    }
+   },
+   "google_takvim_etkinlik": "kdivkah8fvf2klr9cho333aqfc"
+  },
+  {
+   "tarih": "2027-01-02",
+   "saat": "18:00",
+   "film": "Gizli-CEO-Kurye-Kapisi",
+   "tur": "short",
+   "bolum": 12,
+   "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_12.json",
+   "platformlar": {
+    "youtube": {
+     "durum": "planlandi",
+     "metricool_uuid": "-3500035329889775856"
+    },
+    "instagram": {
+     "durum": "planlandi",
+     "metricool_uuid": "6482493037112020289"
+    },
+    "tiktok": {
+     "durum": "planlandi",
+     "metricool_uuid": "2260892828112408277"
+    }
+   },
+   "google_takvim_etkinlik": "hq5sf25bv7io26umshpogme75g"
+  },
+  {
+   "tarih": "2027-01-03",
+   "saat": "18:00",
+   "film": "Gizli-CEO-Kurye-Kapisi",
+   "tur": "short",
+   "bolum": 13,
+   "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_13.json",
+   "platformlar": {
+    "youtube": {
+     "durum": "planlandi",
+     "metricool_uuid": "-9103104249487733355"
+    },
+    "instagram": {
+     "durum": "planlandi",
+     "metricool_uuid": "4088570578018649496"
+    },
+    "tiktok": {
+     "durum": "planlandi",
+     "metricool_uuid": "3327174253143998555"
+    }
+   },
+   "google_takvim_etkinlik": "viks9smbnvc451s4bm7al9bb98"
+  },
+  {
+   "tarih": "2027-01-04",
+   "saat": "18:00",
+   "film": "Gizli-CEO-Kurye-Kapisi",
+   "tur": "short",
+   "bolum": 14,
+   "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_14.json",
+   "platformlar": {
+    "youtube": {
+     "durum": "planlandi",
+     "metricool_uuid": "-3992885490745259337"
+    },
+    "instagram": {
+     "durum": "planlandi",
+     "metricool_uuid": "6606439715867346089"
+    },
+    "tiktok": {
+     "durum": "planlandi",
+     "metricool_uuid": "-1554424855665687664"
+    }
+   },
+   "google_takvim_etkinlik": "17clumj5329agn2g47nmd4efpo"
+  },
+  {
+   "tarih": "2027-01-05",
+   "saat": "18:00",
+   "film": "Gizli-CEO-Kurye-Kapisi",
+   "tur": "short",
+   "bolum": 15,
+   "meta": "Gizli-CEO-Kurye-Kapisi/yayin/bolum_15.json",
+   "platformlar": {
+    "youtube": {
+     "durum": "planlandi",
+     "metricool_uuid": "-3605229438472138797"
+    },
+    "instagram": {
+     "durum": "planlandi",
+     "metricool_uuid": "-7567195653446680402"
+    },
+    "tiktok": {
+     "durum": "planlandi",
+     "metricool_uuid": "1539029264912368455"
+    }
+   },
+   "google_takvim_etkinlik": "d2bc5uf0jrtglokn8og5nt4spc"
+  },
+  {
+   "tarih": "2027-01-06",
+   "saat": "18:00",
+   "film": "Gizli-CEO-Kurye-Kapisi",
+   "tur": "uzun",
+   "parca": 1,
+   "meta": "Gizli-CEO-Kurye-Kapisi/yayin/tam_film_parca_1.json",
+   "platformlar": {
+    "youtube": {
+     "durum": "planlandi",
+     "metricool_uuid": "-9218846949348588338"
+    }
+   },
+   "google_takvim_etkinlik": "cjbsn7a75qlubn0g5a29923j3g"
+  },
+  {
+   "tarih": "2027-01-06",
+   "saat": "20:00",
+   "film": "Gizli-CEO-Kurye-Kapisi",
+   "tur": "uzun",
+   "parca": 2,
+   "meta": "Gizli-CEO-Kurye-Kapisi/yayin/tam_film_parca_2.json",
+   "platformlar": {
+    "youtube": {
+     "durum": "planlandi",
+     "metricool_uuid": "-6451361389022917727"
+    }
+   },
+   "google_takvim_etkinlik": "cjbsn7a75qlubn0g5a29923j3g"
+  }
+ ]
 }

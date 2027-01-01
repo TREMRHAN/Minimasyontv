@@ -62,7 +62,18 @@ yayın için 18:00-18:30 arası, 30 dk önce açılır hatırlatmalı bir etkinl
 başlık, video/kapak yolları ve depo bağlantısı. Etkinlik kimliğini `google_takvim_etkinlik` alanına yaz;
 alanı dolu olan yayın için yeni etkinlik oluşturma (tarih değişirse `update_event` ile güncelle).
 
-## 5. Yeni film üretimi (ayda bir film: 15 Shorts + 1 uzun yatay video)
+## 5. Yeni film üretimi (ayda iki film: her biri 15 Shorts + 1 uzun yatay video)
+
+**2027-01-01 KULLANICI KARARI:** "En kaliteli nasıl çıkarabiliyorsan öyle çıkar, tek seferde 1 aylık yap, sadece yüklemesi kalsın."
+Bir ay = 2 film = 30 Shorts + 2 tam film. Tarihler: Beyaz Önlük 7-21 Ocak + film 22 Ocak; Oda 101 23 Ocak-6 Şubat + film 7 Şubat.
+
+**YouTube sınırı:** Metricool ücretsiz planı YouTube'da ayda yaklaşık 4 videoya izin veriyor ("Due to high demand..."), 30 ve 31 Aralık bölümleri
+bu yüzden YouTube'a çıkmadı. Ücretli plan alma. Ücretsiz çıkış yolu: kullanıcı Minimasyon TV YouTube kanalını vidIQ'ya bağlarsa vidIQ
+üzerinden yüklenebilir; değilse kullanıcı elle yükler. Hata alan gönderiyi aynı platformda kör biçimde tekrar deneme.
+
+**Yeni görsel motor (Beyaz Önlük ile):** karakterler Leonardo'da tek parça listesi olarak çizilir (`gorsel/ISTEKLER.json`), `motor/kukla.py` iskelete bağlar,
+`motor/sahne.py` + `<Film>/reji.py` her sahneyi elle yönetir. Leonardo aynı anda tek üretim kabul ediyor (önceki bitmeden yenisini isteme), görsel başına 145 kredi.
+
 
 Önce `URETIM.json`'a `{"durum":"devam ediyor","baslangic":...,"film":...}` yazıp push et (çift üretimi önler).
 
@@ -87,7 +98,7 @@ Aşamalar (her çalıştırmada kalınan yerden devam; aşamayı URETIM.json `as
    - Beyaz Önlük istek listesi hazır: Diziler `Beyaz-Onluk/gorsel/ISTEKLER.json` (28 görsel, sıralı, ~2.760 kredi). 28 Aralık'ta kredi yetersizdi.
    - Yapay zekâ videosu tek klipte 300 kredi onay sınırını aşıyor, kullanıcı onayı olmadan üretme. Canlandırma motorla: yürüyüş, göz kırpma, dudak uyumu gerçek olacak.
    - **Google AI Flow**: bağlayıcısı yok, doğrudan kullanılamaz. Kullanıcı kendi ürettiği Flow kliplerini Google Drive'a koyarsa Drive bağlayıcısıyla alıp kullan;
-     bunu bekleme ve şart koşma. Ideogram hesabı bağlı ama üretim kredisi yok (satın alma), vidIQ kredisi 0 (31 Aralık'ta yenilenir).
+     bunu bekleme ve şart koşma. Ideogram hesabı bağlı ama üretim kredisi yok (satın alma), vidIQ 150 kredi (31 Ocak'ta yenilenir).
 4. **test**: Bir sahnelik dikey test klibi render et, kareleri gözle incele, ilk filmden belirgin iyi değilse düzelt.
 5. **render**: 15 bölüm + tam film, Diziler §7 kalite listesi. Karakterler bölümden bölüme aynı kalmalı.
 6. **yayın**: paket, TAKVIM, Metricool, Google Takvim.
