@@ -42,3 +42,6 @@
 - Bölüm 7, 8 ve 11 üç platformda da yayında. Bölüm 9 ve 10 Instagram ve TikTok'ta yayında, **YouTube'a çıkmadı**:
   Metricool ücretsiz planda YouTube'u ayda yaklaşık 4 videoyla sınırlıyor. Bölüm 12-15 ve tam film de bu sınıra takılabilir.
 - Beyaz Önlük: senaryo, ses, müzik, efekt ve Leonardo görselleri bitti. 15 bölümün sahnelemesi yazıldı, kareler dikey ve yatay olarak incelendi; render başladı.
+- **Beyaz Önlük bitti ve zamanlandı:** 15 bölüm x 3 platform (7-21 Ocak, her gün 18:00) + tam filmin 2 kısmı (22 Ocak 18:00 ve 20:00, YouTube).
+  47 gönderi Metricool'dan geri okundu, hepsi takvimle aynı; Google Takvim'de 16 etkinlik var.
+- **Oda 101:** senaryo, 15 bölümün sahnelemesi, sesler, müzikler, görseller ve kapaklar hazır; render sürüyor. Yayın 23 Ocak - 7 Şubat.

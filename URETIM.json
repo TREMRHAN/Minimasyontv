@@ -1,8 +1,8 @@
 {
  "durum": "devam ediyor",
- "film": "Beyaz Önlük",
- "klasor": "Beyaz-Onluk",
- "baslangic": "2026-12-28",
+ "film": "Oda 101",
+ "klasor": "Oda-101",
+ "baslangic": "2027-01-01",
  "asama": "render",
  "tamamlanan": [
   "senaryo",
@@ -11,9 +11,16 @@
   "reji"
  ],
  "siradaki_film": {
-  "film": "Oda 101",
-  "klasor": "Oda-101",
-  "asama": "senaryo"
+  "film": "BURSLU",
+  "klasor": "Burslu",
+  "asama": "başlamadı (Diziler CLAUDE.md §8)"
  },
- "plan": "2 film x (15 Shorts + 1 tam film) tek pakette"
+ "plan": "2 film x (15 Shorts + 1 tam film) tek pakette",
+ "biten_filmler": [
+  {
+   "film": "Beyaz Önlük",
+   "klasor": "Beyaz-Onluk",
+   "yayin": "2027-01-07 / 2027-01-22"
+  }
+ ]
 }
