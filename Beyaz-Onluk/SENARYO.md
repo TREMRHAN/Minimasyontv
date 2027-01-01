@@ -486,7 +486,7 @@
 ---
 
 ## BÖLÜM 9: BİLEZİK  ·  ≈ 1:55
-**Shorts başlığı:** Kızı için son bileziğini verdi… Doktor çekmecesine attı 💔 | Bölüm 9
+**Shorts başlığı:** Kızı için son bileziğini verdi… Görevli kendi cebine attı 💔 | Bölüm 9
 
 **0:00–0:03 · TEKRAR**: Masal ve kutu. "O benim yeni kalbim mi?"
 
