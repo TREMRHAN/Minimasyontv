@@ -33,7 +33,9 @@ doğrula. Uymuyorsa gönderi oluşturma, `DURUM.md`'ye yaz. Anahtarları asla de
 └── SENARYO.md
 TAKVIM.json                     yayın takvimi (tüm filmler)
 DURUM.md                        son çalıştırmanın özeti
-araclar/yayin_paketi.py         kapak + metin üretici
+araclar/kapak.py                 kapak üretici (film 2 ve sonrası; yüz hiç kapanmaz)
+araclar/metin_paketi.py          yayin/*.json + YAYIN.md + TAKVIM kayıtları (film 2 ve sonrası)
+araclar/yayin_paketi.py          film 1'in eski üreticisi
 ```
 
 ## 3. Yayın kuralları
@@ -53,6 +55,10 @@ TAKVIM.json'da `durum: "bekliyor"` olan her (yayın, platform) için, videolar G
 3. Dönen `uuid`'yi `metricool_uuid`'ye ve `durum: "planlandi"`yı yaz. "planlandi" olanı tekrar oluşturma.
    Önce `getScheduledPosts` ile aynı tarihte aynı gönderi var mı bak (çift paylaşım olmasın).
 4. Hata olursa `durum: "hata"` + neden; diğerlerine devam et. Tarihi geçmiş yayını geçmişe zamanlama.
+5. **Büyük dosya (tam film, 100 MB üstü):** GitHub kabul etmez, Releases bu oturumlarda kapalı. Ücretsiz ve kayıpsız yol:
+   `vidiq_video_upload` (`localFile` yolu, boyutu, `video/mp4`) → dönen imzalı adrese dosyayı PUT et → aynı aracı `uploadId` ile çağır →
+   `videoUrl` (7 gün geçerli) Metricool `media` alanına. Metricool dosyayı hemen kendine kopyalar. İmzalı adresi asla depoya yazma.
+6. Zamanladıktan sonra `getScheduledPosts` ile geri oku: sayı, tarih, platform tutmalı, aynı gün ve platformda iki kayıt olmamalı.
 
 ## 4b. Google Takvim
 
@@ -106,10 +112,11 @@ Aşamalar (her çalıştırmada kalınan yerden devam; aşamayı URETIM.json `as
 - Senaryo, hikâye ve teknik kurallar: Diziler deposundaki `CLAUDE.md` + `docs/`. Senaryo onayı kapısı bu otomasyonda
   **atlanır** (kullanıcı "bana soru sorma, her şeyi otomatik yap" dedi); senaryoyu yine `<Film>/SENARYO.md`'ye yaz.
 - Yeni dizi fikri: Diziler `docs/HIKAYE_FORMULU.md` fikir havuzundan, önceki filmlerle aynı olmayan bir "gizli kimlik + intikam" hikâyesi.
-- Diziler deposunda: `bash kurulum.sh`, yeni `<Film>/` klasörü (Gizli-CEO-Kurye-Kapisi'deki `uret.py`, `karakterler.py`
-  yapısını örnek al), 15 dikey bölüm + yatay parçalar + tam film; her bölüm 90-120 sn, −14 LUFS, tepe < −1 dBFS.
+- Diziler deposunda: `bash kurulum.sh`, yeni `<Film>/` klasörü (`Oda-101/` yapısını örnek al; adımlar Diziler
+  `CLAUDE.md` §9), 15 dikey bölüm + yatay parçalar + tam film; her bölüm 90-120 sn, −14 LUFS, tepe < −1 dBFS.
 - Tam filmi ≤15 dk ve <100 MB parçalara böl: bölüm sınırındaki anahtar karede `ffmpeg -c copy` ile kes (kayıpsız; iki geçişli concat kodlaması çöküyor).
-- Buraya kopyala: Shorts, Tam-Film, SENARYO.md; `python3 araclar/yayin_paketi.py ...` ile kapak + metinler
-  (temiz kareler: motorda `altyazi_ciz` ve `ust_bant` boş fonksiyonla, `son_kart - 2.5` sn).
+- Buraya kopyala: Shorts, SENARYO.md. Kapak ve metin: Diziler `motor/temiz_kare.py` ile altyazısız kareler →
+  `python3 araclar/kapak.py <Film> <Diziler/Film/kapak.json> <kareler>` → `python3 araclar/metin_paketi.py <Film> <kapak.json> <YYYY-AA-GG>`
+  (örnek ayar: Diziler `Beyaz-Onluk/kapak.json`). Kapakları ve metinleri gözle kontrol et; metin videoda olanla birebir tutmalı.
 - TAKVIM.json'a ekle: son yayın gününden sonraki gün (film geç biterse bittiği günün ertesi) başlayarak 15 gün Shorts, 16. gün uzun video.
 - `URETIM.json` → `{"durum":"bitti",...}`. Diziler ve Minimasyontv depolarını commit + push et.
