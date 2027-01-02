@@ -1,14 +1,19 @@
 {
- "durum": "devam ediyor",
+ "durum": "bitti",
  "film": "Oda 101",
  "klasor": "Oda-101",
  "baslangic": "2027-01-01",
- "asama": "render",
+ "asama": "zamanlandı",
  "tamamlanan": [
   "senaryo",
   "ses",
   "görsel",
-  "reji"
+  "reji",
+  "render",
+  "tam film",
+  "yayın paketi",
+  "Metricool (47)",
+  "Google Takvim (16)"
  ],
  "siradaki_film": {
   "film": "BURSLU",
@@ -21,6 +26,12 @@
    "film": "Beyaz Önlük",
    "klasor": "Beyaz-Onluk",
    "yayin": "2027-01-07 / 2027-01-22"
+  },
+  {
+   "film": "Oda 101",
+   "klasor": "Oda-101",
+   "yayin": "2027-01-23 / 2027-02-07"
   }
- ]
+ ],
+ "bitis": "2027-01-02"
 }

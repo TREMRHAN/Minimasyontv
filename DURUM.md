@@ -1,10 +1,10 @@
 # Durum
 
-**Son güncelleme:** 2027-01-01
+**Son güncelleme:** 2027-01-02
 
 - Film 1 **GİZLİ CEO: Kurye Kapısı**: 47 gönderi Metricool'da zamanlandı (15 bölüm x 3 platform + tam filmin 2 kısmı).
 - Yayın: 22 Aralık 2026 - 5 Ocak 2027 her gün 18:00; tam film 6 Ocak 18:00 ve 20:00 (YouTube).
-- Sıradaki film 29 Aralık sonrası otomatik üretilecek ve zamanlanacak.
+- Film 2 **BEYAZ ÖNLÜK** (7-22 Ocak) ve film 3 **ODA 101** (23 Ocak - 7 Şubat) hazır ve zamanlandı. Sıradaki film: **BURSLU** (henüz başlamadı).
 
 ## 22 Aralık kontrolü (18:25)
 
@@ -44,4 +44,12 @@
 - Beyaz Önlük: senaryo, ses, müzik, efekt ve Leonardo görselleri bitti. 15 bölümün sahnelemesi yazıldı, kareler dikey ve yatay olarak incelendi; render başladı.
 - **Beyaz Önlük bitti ve zamanlandı:** 15 bölüm x 3 platform (7-21 Ocak, her gün 18:00) + tam filmin 2 kısmı (22 Ocak 18:00 ve 20:00, YouTube).
   47 gönderi Metricool'dan geri okundu, hepsi takvimle aynı; Google Takvim'de 16 etkinlik var.
-- **Oda 101:** senaryo, 15 bölümün sahnelemesi, sesler, müzikler, görseller ve kapaklar hazır; render sürüyor. Yayın 23 Ocak - 7 Şubat.
+- **Oda 101:** senaryo, 15 bölümün sahnelemesi, sesler, müzikler, görseller ve kapaklar hazır; render başladı.
+
+## 2 Ocak 2027
+
+- **Oda 101 bitti ve zamanlandı:** 15 bölüm x 3 platform (23 Ocak - 6 Şubat, her gün 18:00) + tam filmin 2 kısmı (7 Şubat 18:00 ve 20:00, YouTube).
+  47 gönderi Metricool'dan geri okundu, hepsi takvimle aynı ve çift yok; Google Takvim'de 16 etkinlik var.
+- **Bir aylık paket tamam:** 2 film, 30 Shorts + 2 tam film. 7 Şubat'a kadar üretilecek bir şey kalmadı.
+- **YouTube sınırı:** Metricool'un ücretsiz planı YouTube'u ayda yaklaşık 4 videoyla sınırlıyor; takvimdeki YouTube paylaşımlarının çoğu buna takılabilir.
+  Ücretsiz çözüm, kanalı vidIQ'ya bağlamak. Bağlanırsa önce Metricool'daki YouTube gönderileri silinir, sonra vidIQ'dan zamanlanır (**çift paylaşım yok**).
